@@ -7,32 +7,31 @@ First, choose:
 - **One data‑centre operator** (e.g., AWS, Azure/Microsoft, Google, Equinix, Digital Realty, OVH) and
 - **One digital platform** (e.g., YouTube, Instagram, Netflix, TikTok, X, or a generative‑AI service).
 
-> Keep claims grounded in the companies’ published reports or reputable analyses. **Link and cite every number.**
-
----
+Case A: Google
+Case B: Netflix
 
 ## 1) Executive summary (≈150 words)
 *Give one‑sentence findings for (a) the data‑centre operator or (b) the digital platform. State the single most impactful improvement you recommend to each, with one reason why it would help.*
 
 ---
 
-## 2) Case A — Data‑centre operator: <Operator name>
+## 2) Case A — Data‑centre operator: Google
 
 ### 2.1 What they report (energy, carbon by scope, water)
-*Bullet the most recent **quantitative** facts the operator discloses. Include any notes on Scope 1/2/3, renewable/clean‑power strategy, and **water** (e.g., WUE or water‑reduction initiatives). Each item should end with an inline citation link.*
-
-- Example: "Scope 2 (location‑based) trend in region X …" (source)
-- Example: "Water reporting / WUE (if published) …" (source)
+According to Google Environment Report 2026:
+1. Electricity consumption increased by 37% in 2025.
+2. Scope 1 emissions. 86,100 tonnes of CO₂e. 
+3. Scope 2 (market-based): approximately 2.8 million tonnes of CO₂e. 
+4. Scope 3 emissions (ambition-based) increased by 25%.
+5. Google singed agreements for over 12 GW of clean energy capacity.
 
 ### 2.2 LB vs MB in practice (2–4 sentences)
-*Explain the difference between **location‑based (LB)** and **market‑based (MB)** emissions for electricity, and why LB is the right view for **engineering choices** (region/time). If available, add one sentence referencing your operator’s cloud carbon tooling (e.g., AWS CCFT, Google Carbon Footprint, Azure Carbon Optimisation) and what it shows.*
+Google Cloud Carbon Footprint reporting methodology 2026 shows that location-based emissions depend on the local electricity grid. Market-based emissions consider energy purchasing agreements and renewable energy certificates. LB helps engineers choose cleaner locations and operating times. Google Cloud's Carbon Footprint tool provides both measurements. 
 
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
-*Discuss siting/latency vs. carbon trade‑offs and **water** considerations (evaporative vs air/refrigerant cooling; potential **peak‑day water spikes**). Cite at least **two** sources here.*
+Data centers in cleaner energy regions may increase latency if they are far from users (Google 2026 Environmental report and Google Cloud Carbon Footprint reporting methodology 2026). Water-based cooling reduces electricity demand but increases water consumption. 
 
----
-
-## 3) Case B — Digital platform: <Platform name>
+## 3) Case B — Digital platform: Netflix
 
 ### 3.1 What’s public (policies, metrics)
 *Summarise what the platform or its parent company reports about energy/carbon (by scope where applicable) and any relevant targets or initiatives. Use concrete numbers where possible and cite.*
