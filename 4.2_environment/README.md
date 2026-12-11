@@ -11,7 +11,8 @@ Case A: Google
 Case B: Netflix
 
 ## 1) Executive summary (≈150 words)
-*Give one‑sentence findings for (a) the data‑centre operator or (b) the digital platform. State the single most impactful improvement you recommend to each, with one reason why it would help.*
+Google uses clean energy, but growing AI demand increases electricity consumption. Netflix also needs energy to provide video streaming services.
+Google should publish more information about carbon emissions and water usage. Netflix should process data when cleaner energy is availoable.
 
 ---
 
@@ -34,13 +35,18 @@ Data centers in cleaner energy regions may increase latency if they are far from
 ## 3) Case B — Digital platform: Netflix
 
 ### 3.1 What’s public (policies, metrics)
-*Summarise what the platform or its parent company reports about energy/carbon (by scope where applicable) and any relevant targets or initiatives. Use concrete numbers where possible and cite.*
+According to Netflix Environmental, Social & Governance 2025:
+1. Electricity consumption: 168,425 MWh
+2. Scope 1: 38,379 tonnes of CO₂e.
+3. Scope 2 (market-based): 160 tonnes of CO₂e.
+4. Scope 2 (location-based): 41,284 tonnes of CO₂e.
+5. Scope 3: 1,053,657 tonnes of CO₂e.
 
 ### 3.2 Operational realities & carbon‑aware opportunities (≈1 paragraph)
-*Identify the dominant workloads (e.g., video streaming vs. AI inference) and describe **one** realistic way to reduce LB emissions **without harming user experience** (e.g., time‑shifting non‑urgent batch work, region choice for background analytics, demand‑shaping during dirty hours). Cite at least one supporting source.*
+Netflix uses video streaming, video encoding, data storage and recommendation systems. Moving non-urgent computing tasks to periods with cleaner electricity could reduce carbon emissions without affecting video quality or customer experience.
 
 ### 3.3 Water awareness (3–5 sentences)
-*If the platform operates first‑party data centres (or relies heavily on hyperscalers in water‑stressed regions), note potential WUE/peak‑day implications. If no data is available, state that and explain what should be reported.*
+Netflix depends on external data-centre providers. These facilities may use water for cooling. Detailed Netflix-specific WUE and peak-day water consumption figures are not available in the sources used. Netflix should publish more information about its providers' water consumption
 
 ---
 
