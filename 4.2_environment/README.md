@@ -29,7 +29,7 @@ According to Google Environment Report 2026:
 Google Cloud Carbon Footprint reporting methodology 2026 shows that location-based emissions depend on the local electricity grid. Market-based emissions consider energy purchasing agreements and renewable energy certificates. LB helps engineers choose cleaner locations and operating times. Google Cloud's Carbon Footprint tool provides both measurements. 
 
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
-Data centers in cleaner energy regions may increase latency if they are far from users (Google 2026 Environmental report and Google Cloud Carbon Footprint reporting methodology 2026). Water-based cooling reduces electricity demand but increases water consumption. 
+Data centers in cleaner energy regions may increase latency if they are far from users (Google 2026 Environmental report and Google Cloud Carbon Footprint reporting methodology 2026). Water-based cooling reduces electricity demand but increases water consumption. Air colling saves water but may require more electricity. Hot weather can increase cooling requirements and water demand. 
 
 ## 3) Case B — Digital platform: Netflix
 
@@ -45,29 +45,12 @@ Data centers in cleaner energy regions may increase latency if they are far from
 ---
 
 ## 4) Two concrete recommendations (≈150–200 words total)
-- **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*  
-- **For the platform**: *Write 2–4 sentences. Example themes: default carbon‑aware scheduling for non‑urgent tasks; nudge background jobs to low‑carbon regions; lightweight formats/bitrates at no QoE loss; publish more granular impact data.*
+Google: Publish regional carbon emissions, water usage effectiveness and peak-day water consumption through a public dashboard. This would support better engineering decisions and reduce environmental risks.
+Netflix: Schedule video encoding and data processing when cleaner energy is available to reduce emissions without affecting streaming quality.
 
 ---
 
 ## References (numbered list with links)
-*List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
-1. *Organisation/Report title (Year).* [Link](https://example.org)  
-2. *Provider tool or dashboard doc.* [Link](https://example.org)
-
-> **Tips**: Prefer recent operator/platform sustainability reports; electricity‑sector analyses (e.g., IEA/EIA); major cloud carbon‑tool docs (AWS CCFT / Google Carbon Footprint / Azure Carbon Optimisation). Match each number to an inline citation in the text like this: `[1]`.
-
----
-
-## Optional appendix (delete if unused)
-- **Figure A1**: *Intensity vs time for two regions with your recommended window highlighted.*
-- **Data extraction notes**: *Where you pulled numbers from (page/table), any assumptions.*
-- **Glossary (one‑liners)**: *LB, MB, WUE, Scope 1/2/3.*
-
----
-
-### Formatting hints (delete after drafting)
-- Use short paragraphs, bullets, and tables sparingly for clarity.
-- Keep units consistent (e.g., gCO₂/kWh; kgCO₂). If you compute anything, show the formula.
-- Prefer **location‑based** data for comparisons across regions/times; mention MB only to explain the accounting difference.
-- Avoid vague claims (e.g., “green”, “sustainable”) unless backed by a specific metric and citation.
+Google (2026) Environmental Report. Available at: https://sustainability.google/files/1699a2e19277e478b38a659f00cb38398a836e8c/download-1699a2e1.pdf (Accessed: 11 December 2026).
+Google Cloud (2026) Carbon Footprint reporting methodology. Available at: https://docs.cloud.google.com/carbon-footprint/docs/methodology (Accessed: 11 December 2026).
+Netflix (2025) Environmental, Social & Governance report. Available at: https://s22.q4cdn.com/959853165/files/doc_downloads/2026/6/2025-Netflix-Environmental-Social-Governance-Report.pdf (Accessed: 11 December 2026).
